@@ -19,7 +19,7 @@ This project implements real-time speech-to-text functionality using **SwiftUI**
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/legin098/SpeechToText.git
+   git clone https://github.com/saha-sagnik/SpeechToText-iOS.git
    ```
 2. Open the project in Xcode:
    ```bash
@@ -43,8 +43,3 @@ This project implements real-time speech-to-text functionality using **SwiftUI**
 ## Contributions
 
 Contributions are welcome. Fork the repository, create a new branch, and open a pull request with your improvements.
-
-## Contact
-
-- [LinkedIn: Jesus Cruz Suárez](https://www.linkedin.com/in/jesusantoniocruzsuarez-desarrollador/)
-- [GitHub: legin098](https://github.com/legin098)
